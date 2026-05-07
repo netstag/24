@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restaurant Menu App</title>
+
+    <!-- jQuery Mobile CDN -->
+    <link rel="stylesheet"
+          href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+
+    <!-- jQuery + jQuery Mobile -->
+    <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .header-style {
+            background-color: #d35400 !important;
+            color: white !important;
+        }
+
+        .ui-header .ui-title {
+            color: white !important;
+        }
+
+        /* Green Cards on Home Page */
+        .ui-listview li {
+            background: #2ecc71 !important;
+            border-color: #27ae60 !important;
+        }
+
+        .ui-listview li a {
+            background: #2ecc71 !important;
+            color: white !important;
+        }
+
+        .ui-listview li h2,
+        .ui-listview li p {
+            color: white !important;
+        }
+
+        .menu-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .detail-img {
+            width: 80%;
+            max-width: 420px;
+            height: auto;
+            display: block;
+            margin: 0 auto 12px;
+            border-radius: 15px;
+        }
+
+        #pizza .ui-content,
+        #burger .ui-content,
+        #pasta .ui-content,
+        #sandwich .ui-content,
+        #fries .ui-content,
+        #icecream .ui-content {
+            text-align: center;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        .desc {
+            color: #555;
+        }
+
+        .order-btn {
+            margin-top: 12px;
+            background: #d35400 !important;
+            color: white !important;
+            border: none !important;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- HOME PAGE -->
+<div data-role="page" id="home">
+
+    <div data-role="header" class="header-style">
+        <h1>🍽️ Food Menu</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <ul data-role="listview" data-inset="true">
+
+            <!-- Pizza -->
+            <li>
+                <a href="#pizza">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591"
+                         class="menu-img">
+
+                    <h2>Margherita Pizza</h2>
+
+                    <p>Classic cheese pizza</p>
+                </a>
+            </li>
+
+            <!-- Burger -->
+            <li>
+                <a href="#burger">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+                         class="menu-img">
+
+                    <h2>Cheese Burger</h2>
+
+                    <p>Juicy grilled burger</p>
+                </a>
+            </li>
+
+            <!-- Pasta -->
+            <li>
+                <a href="#pasta">
+                    <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9"
+                         class="menu-img">
+
+                    <h2>White Sauce Pasta</h2>
+
+                    <p>Creamy Italian pasta</p>
+                </a>
+            </li>
+
+            <!-- Sandwich -->
+            <li>
+                <a href="#sandwich">
+                    <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af"
+                         class="menu-img">
+
+                    <h2>Grilled Sandwich</h2>
+
+                    <p>Toasted sandwich with cheese</p>
+                </a>
+            </li>
+
+            <!-- Fries -->
+            <li>
+                <a href="#fries">
+                    <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f"
+                         class="menu-img">
+
+                    <h2>French Fries</h2>
+
+                    <p>Crispy salted fries</p>
+                </a>
+            </li>
+
+            <!-- Ice Cream -->
+            <li>
+                <a href="#icecream">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb"
+                         class="menu-img">
+
+                    <h2>Chocolate Ice Cream</h2>
+
+                    <p>Rich chocolate scoop</p>
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+<!-- PIZZA PAGE -->
+<div data-role="page" id="pizza">
+
+    <div data-role="header" class="header-style">
+        <a href="#home" data-icon="back">Back</a>
+        <h1>Pizza Details</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591"
+             class="detail-img">
+
+        <h2>Margherita Pizza</h2>
+
+        <p class="price">₹299</p>
+
+        <p class="desc">
+            Fresh mozzarella cheese, tomato sauce,
+            and basil leaves baked to perfection.
+        </p>
+
+        <a href="#"
+           class="ui-btn ui-btn-inline ui-corner-all order-btn">
+
+            Order Now
+
+        </a>
+
+    </div>
+
+</div>
+
+<!-- BURGER PAGE -->
+<div data-role="page" id="burger">
+
+    <div data-role="header" class="header-style">
+        <a href="#home" data-icon="back">Back</a>
+        <h1>Burger Details</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+             class="detail-img">
+
+        <h2>Cheese Burger</h2>
+
+        <p class="price">₹199</p>
+
+        <p class="desc">
+            Grilled patty with cheese,
+            lettuce, tomato, and special sauce.
+        </p>
+
+        <a href="#"
+           class="ui-btn ui-btn-inline ui-corner-all order-btn">
+
+            Order Now
+
+        </a>
+
+    </div>
+
+</div>
+
+<!-- PASTA PAGE -->
+<div data-role="page" id="pasta">
+
+    <div data-role="header" class="header-style">
+        <a href="#home" data-icon="back">Back</a>
+        <h1>Pasta Details</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9"
+             class="detail-img">
+
+        <h2>White Sauce Pasta</h2>
+
+        <p class="price">₹249</p>
+
+        <p class="desc">
+            Creamy Alfredo pasta with herbs and vegetables.
+        </p>
+
+        <a href="#"
+           class="ui-btn ui-btn-inline ui-corner-all order-btn">
+
+            Order Now
+
+        </a>
+
+    </div>
+
+</div>
+
+<!-- SANDWICH PAGE -->
+<div data-role="page" id="sandwich">
+
+    <div data-role="header" class="header-style">
+        <a href="#home" data-icon="back">Back</a>
+        <h1>Sandwich Details</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af"
+             class="detail-img">
+
+        <h2>Grilled Sandwich</h2>
+
+        <p class="price">₹149</p>
+
+        <p class="desc">
+            Toasted bread layered with fresh veggies,
+            cheese, and a light spread.
+        </p>
+
+        <a href="#"
+           class="ui-btn ui-btn-inline ui-corner-all order-btn">
+
+            Order Now
+
+        </a>
+
+    </div>
+
+</div>
+
+<!-- FRIES PAGE -->
+<div data-role="page" id="fries">
+
+    <div data-role="header" class="header-style">
+        <a href="#home" data-icon="back">Back</a>
+        <h1>Fries Details</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f"
+             class="detail-img">
+
+        <h2>French Fries</h2>
+
+        <p class="price">₹99</p>
+
+        <p class="desc">
+            Crispy golden fries served hot
+            with seasoning and dip.
+        </p>
+
+        <a href="#"
+           class="ui-btn ui-btn-inline ui-corner-all order-btn">
+
+            Order Now
+
+        </a>
+
+    </div>
+
+</div>
+
+<!-- ICE CREAM PAGE -->
+<div data-role="page" id="icecream">
+
+    <div data-role="header" class="header-style">
+        <a href="#home" data-icon="back">Back</a>
+        <h1>Ice Cream Details</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb"
+             class="detail-img">
+
+        <h2>Chocolate Ice Cream</h2>
+
+        <p class="price">₹129</p>
+
+        <p class="desc">
+            Rich and creamy chocolate ice cream
+            topped with choco chips.
+        </p>
+
+        <a href="#"
+           class="ui-btn ui-btn-inline ui-corner-all order-btn">
+
+            Order Now
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
